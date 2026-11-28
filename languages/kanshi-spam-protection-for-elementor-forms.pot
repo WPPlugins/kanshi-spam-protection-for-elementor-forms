@@ -4,3 +4,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kanshi Spam Protection for Elementor Forms 1.0.0\\n"
 "Content-Type: text/plain; charset=UTF-8\\n"
+
+#: includes/class-atomic-forms-integration.php
+msgid "Kanshi Spam Protection"
+msgstr ""
+
+#: includes/class-atomic-forms-integration.php
+msgid "Enable spam protection"
+msgstr ""
+
+#: includes/class-atomic-forms-integration.php
+msgid "Evaluate submissions with Kanshi before Atomic Form actions run."
+msgstr ""
