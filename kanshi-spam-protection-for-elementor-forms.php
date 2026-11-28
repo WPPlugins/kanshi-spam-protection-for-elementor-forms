@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Kanshi Spam Protection for Elementor Forms
- * Description: Protect your Elementor Pro Forms from spam with Kanshi's intelligent AI-powered detection. No CAPTCHA challenges, no annoying interruptions, and no changes to your form's design.
- * Version: 1.1.0
+ * Description: Protect your Elementor Forms from spam with Kanshi's intelligent AI-powered detection. No CAPTCHA challenges, and no changes to your form's design.
+ * Version: 1.1.2
  * Author: Kanshi
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
