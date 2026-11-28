@@ -4,11 +4,11 @@ Tags: spam, elementor, forms, anti-spam
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Requires Elementor and Elementor Pro. Protect Elementor Pro Forms from spam submissions using Kanshi spam detection.
+Protect your Elementor Pro Forms from spam with Kanshi's intelligent AI-powered detection. No CAPTCHA challenges, no annoying interruptions, and no changes to your form's design.
 
 == Description ==
 
