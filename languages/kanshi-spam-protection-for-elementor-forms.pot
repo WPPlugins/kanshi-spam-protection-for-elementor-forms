@@ -1,0 +1,6 @@
+# Copyright (C) 2026 Kanshi
+# This file is distributed under the same license as the Kanshi Spam Protection for Elementor Forms package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Kanshi Spam Protection for Elementor Forms 1.0.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"

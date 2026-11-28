@@ -1,0 +1,13 @@
+body.elementor_page_elementor .kanshi-integration-box { box-sizing: border-box; display: block; width: 100%; margin: 12px 0 24px; padding: 18px 22px 10px; border: 1px solid #c3c4c7; background: #f3f4f5; }
+body.elementor_page_elementor .kanshi-integration-box > h2 { display: flex; align-items: center; gap: 10px; margin: -18px -22px 14px; padding: 12px 22px; background: #263238; color: #fff; }
+body.elementor_page_elementor .kanshi-integration-box > .form-table { display: table; width: 100%; margin: 8px 0 0; background: transparent; }
+body.elementor_page_elementor .kanshi-integration-box > .form-table th, body.elementor_page_elementor .kanshi-integration-box > .form-table td { background: transparent; }
+body.elementor_page_elementor .kanshi-status { margin: 0 0 10px; padding: 10px 14px; border-left: 4px solid #8c8f94; background: #fff; }
+body.elementor_page_elementor .kanshi-status.is-good { border-left-color: #00a32a; }
+body.elementor_page_elementor .kanshi-status.is-bad { border-left-color: #d63638; }
+body.elementor_page_elementor .kanshi-status p { margin: 5px 0; }
+body.elementor_page_elementor .kanshi-key-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+body.elementor_page_elementor .kanshi-key-row input { max-width: 100%; }
+body.elementor_page_elementor .kanshi-save-reminder { margin: 0; font-style: italic; }
+.kanshi-section-logo { display: block; width: 92px; height: auto; }
+@media (max-width: 782px) { body.elementor_page_elementor .kanshi-integration-box { padding: 14px 12px 8px; } body.elementor_page_elementor .kanshi-integration-box > h2 { margin: -14px -12px 12px; padding: 12px; } body.elementor_page_elementor .kanshi-key-row { align-items: stretch; } }
